@@ -1,0 +1,5 @@
+{
+  "name": "Modern Calculator",
+  "description": "A sleek, modern, and user-friendly online calculator built with React and Tailwind CSS. It provides basic arithmetic operations with a responsive and visually appealing interface.",
+  "requestFramePermissions": []
+}
